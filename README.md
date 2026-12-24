@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Ajay 👋
 
-<!--
-**Aj-android-dev/Aj-android-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Android Developer | Kotlin | Java | Jetpack Compose
 
-Here are some ideas to get you started:
+Building modern Android applications with clean UI, maintainable code, and practical problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about Android development, continuous learning, and exploring modern technologies to build better mobile experiences.
+
+---
+
+## 🚀 Featured Projects
+
+### Project 1 · 📱 ComposeApiExplorer
+
+An Android application demonstrating REST API integration and asynchronous programming with Jetpack Compose.
+
+**Highlights:** Retrofit · Coroutines · ViewModel · Navigation Compose · MVVM
+
+🔗 [Explore Repository](https://github.com/Aj-android-dev/ComposeApiExplorer)
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+- **Languages:** Kotlin, Java
+- **UI Development:** Jetpack Compose, Material 3
+- **Architecture:** MVVM, ViewModel
+- **Networking:** Retrofit
+- **Asynchronous Programming:** Kotlin Coroutines
+- **Tools:** Android Studio, Git, GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Kotlin
+- Modern Android Architecture
+- Clean Architecture
+- Dependency Injection
+
+---
+
+## 🎯 Career Goal
+
+To grow as an Android Developer by building reliable, scalable, and high-quality mobile applications while continuously improving my technical skills.
+
+---
+
+*Thanks for visiting my profile! Feel free to explore my repositories.* 😊
